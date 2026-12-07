@@ -98,6 +98,7 @@ Your run will differ. That's expected. Now open [day-1/README.md](day-1/README.m
 
 - **`Set MODEL in .env first`**: you haven't copied `.env.example` to `.env`, or `MODEL` is empty.
 - **`Initializing ChatOllama requires the langchain-ollama package`** (or the same for Anthropic or Gemini): run the `pip install` the message names.
+- **`OpenAIError: Missing credentials`**: `MODEL` is an `openai:` model but `OPENAI_API_KEY` in `.env` is empty. Paste your key, or switch to the free Ollama option.
 - **`command not found: python`**: try `python3`. If neither works, install Python from [python.org](https://www.python.org/downloads/).
 - **Connection refused** with Ollama: open the Ollama app (or run `ollama serve`) and try again.
 - **The agent answers without using any tools**: the model doesn't support tools. Pick another.
