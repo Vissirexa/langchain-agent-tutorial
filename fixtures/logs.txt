@@ -1,0 +1,221 @@
+2026-08-01T18:10:40.527Z  INFO   payment-service     [trace=eb9ea185]  tokenized instrument for principal=u-356583
+2026-08-01T18:11:13.991Z  INFO   checkout-service    [trace=5d67d3cb]  applied promotion code=SAVE10 cart=c-c5d210
+2026-08-01T18:11:26.376Z  INFO   payment-service     [trace=97080e89]  tokenized instrument for principal=u-359902
+2026-08-01T18:12:15.763Z  INFO   inventory-service   [trace=5ef9d86d]  GET /api/v1/inventory/sku/SKU-61680 200 in 199ms
+2026-08-01T18:12:21.034Z  INFO   inventory-service   [trace=bc7fa238]  released expired reservation sku=SKU-42064
+2026-08-01T18:14:42.858Z  INFO   auth-service        [trace=d826f817]  refreshed session for principal=u-127242
+2026-08-01T18:14:49.673Z  INFO   checkout-service    [trace=cfcc1d40]  GET /api/v1/checkout/cart/c-008e0b 200 in 127ms
+2026-08-01T18:15:03.903Z  INFO   checkout-service    [trace=09b13436]  GET /api/v1/checkout/cart/c-38a0dc 200 in 230ms
+2026-08-01T18:16:11.910Z  INFO   payment-service     [trace=788cff09]  tokenized instrument for principal=u-741445
+2026-08-01T18:16:52.129Z  INFO   inventory-service   [trace=4edda46f]  GET /api/v1/inventory/sku/SKU-60709 200 in 114ms
+2026-08-01T18:17:06.174Z  INFO   inventory-service   [trace=4b4cc698]  reserved 1 units sku=SKU-62053
+2026-08-01T18:17:20.734Z  INFO   checkout-service    [trace=b5712200]  applied promotion code=SAVE10 cart=c-8bcbf4
+2026-08-01T18:18:06.608Z  INFO   payment-service     [trace=83fe98f6]  POST /api/v1/payments/authorize 200 in 183ms
+2026-08-01T18:18:22.547Z  INFO   inventory-service   [trace=f50068fe]  GET /api/v1/inventory/sku/SKU-22068 200 in 138ms
+2026-08-01T18:18:31.302Z  INFO   payment-service     [trace=418b2afe]  payment captured amount=126.81 currency=USD
+2026-08-01T18:18:46.077Z  INFO   checkout-service    [trace=b4ea9373]  applied promotion code=SAVE10 cart=c-4374de
+2026-08-01T18:19:12.793Z  INFO   checkout-service    [trace=61fdfff6]  GET /api/v1/checkout/cart/c-5f2085 200 in 122ms
+2026-08-01T18:19:35.029Z  INFO   checkout-service    [trace=92e85603]  POST /api/v1/checkout/submit 200 in 72ms
+2026-08-01T18:19:38.456Z  INFO   inventory-service   [trace=1513963a]  released expired reservation sku=SKU-58927
+2026-08-01T18:20:06.750Z  INFO   inventory-service   [trace=f1f0db9b]  GET /api/v1/inventory/sku/SKU-99582 200 in 29ms
+2026-08-01T18:20:30.379Z  INFO   inventory-service   [trace=ceed44e8]  reserved 1 units sku=SKU-98595
+2026-08-01T18:21:50.597Z  INFO   inventory-service   [trace=49135973]  GET /api/v1/inventory/sku/SKU-26631 200 in 247ms
+2026-08-01T18:22:29.799Z  INFO   auth-service        [trace=847d7052]  token validated for principal=u-906414
+2026-08-01T18:22:38.667Z  INFO   inventory-service   [trace=7184bdc1]  reserved 4 units sku=SKU-44918
+2026-08-01T18:22:54.762Z  INFO   auth-service        [trace=5a13af3b]  token validated for principal=u-929590
+2026-08-01T18:22:57.890Z  INFO   auth-service        [trace=6dd6d287]  refreshed session for principal=u-430443
+2026-08-01T18:23:28.197Z  INFO   inventory-service   [trace=393ffda6]  reserved 4 units sku=SKU-20053
+2026-08-01T18:24:20.357Z  INFO   payment-service     [trace=9931b7b0]  tokenized instrument for principal=u-850433
+2026-08-01T18:24:40.419Z  INFO   checkout-service    [trace=0740bcf4]  POST /api/v1/checkout/submit 200 in 56ms
+2026-08-01T18:24:55.545Z  INFO   auth-service        [trace=7b2ef03f]  POST /api/v1/auth/token 200 in 231ms
+2026-08-01T18:25:08.376Z  INFO   checkout-service    [trace=05927eac]  GET /api/v1/checkout/cart/c-a25065 200 in 37ms
+2026-08-01T18:25:29.126Z  INFO   inventory-service   [trace=ae230a4e]  GET /api/v1/inventory/sku/SKU-55847 200 in 105ms
+2026-08-01T18:25:33.524Z  INFO   payment-service     [trace=667ab1c6]  tokenized instrument for principal=u-185497
+2026-08-01T18:25:43.877Z  INFO   inventory-service   [trace=b837047f]  released expired reservation sku=SKU-90124
+2026-08-01T18:26:24.219Z  INFO   payment-service     [trace=1e240e11]  payment captured amount=451.91 currency=USD
+2026-08-01T18:26:46.912Z  INFO   checkout-service    [trace=b3d5971a]  POST /api/v1/checkout/submit 200 in 227ms
+2026-08-01T18:26:58.236Z  INFO   payment-service     [trace=c9802089]  payment captured amount=452.64 currency=USD
+2026-08-01T18:27:10.052Z  INFO   auth-service        [trace=67e8329b]  refreshed session for principal=u-662719
+2026-08-01T18:27:21.661Z  INFO   inventory-service   [trace=b528a9fa]  released expired reservation sku=SKU-12637
+2026-08-01T18:27:30.932Z  WARN   inventory-service   [trace=7c3632ec]  sku cache miss rate elevated: 24%
+2026-08-01T18:28:03.772Z  INFO   auth-service        [trace=07270980]  refreshed session for principal=u-236985
+2026-08-01T18:28:12.503Z  INFO   payment-service     [trace=18a4c8c5]  tokenized instrument for principal=u-337803
+2026-08-01T18:28:31.139Z  INFO   inventory-service   [trace=c5f8e955]  GET /api/v1/inventory/sku/SKU-20194 200 in 172ms
+2026-08-01T18:29:38.787Z  INFO   auth-service        [trace=99039c49]  POST /api/v1/auth/token 200 in 82ms
+2026-08-01T18:29:54.528Z  INFO   checkout-service    [trace=c15d3589]  checkout session opened for cart=c-7bca75
+2026-08-01T18:29:58.151Z  INFO   checkout-service    [trace=eb005bf2]  POST /api/v1/checkout/submit 200 in 52ms
+2026-08-01T18:31:11.316Z  INFO   payment-service     [trace=8e366115]  payment captured amount=357.16 currency=USD
+2026-08-01T18:32:10.464Z  INFO   payment-service     [trace=c9b3ea31]  payment captured amount=207.37 currency=USD
+2026-08-01T18:32:38.167Z  INFO   payment-service     [trace=fd0e219d]  payment captured amount=18.43 currency=USD
+2026-08-01T18:32:58.970Z  INFO   payment-service     [trace=6db8232f]  tokenized instrument for principal=u-866602
+2026-08-01T18:33:05.034Z  INFO   inventory-service   [trace=58881220]  reserved 2 units sku=SKU-59519
+2026-08-01T18:33:12.800Z  INFO   payment-service     [trace=52d8a2da]  tokenized instrument for principal=u-112177
+2026-08-01T18:33:49.120Z  INFO   inventory-service   [trace=fc1c60d3]  GET /api/v1/inventory/sku/SKU-90808 200 in 83ms
+2026-08-01T18:34:05.116Z  INFO   auth-service        [trace=e028fc87]  refreshed session for principal=u-609212
+2026-08-01T18:34:10.368Z  INFO   checkout-service    [trace=00a697d1]  POST /api/v1/checkout/submit 200 in 95ms
+2026-08-01T18:34:28.786Z  INFO   payment-service     [trace=a3a7d64c]  payment captured amount=100.02 currency=USD
+2026-08-01T18:34:43.376Z  INFO   checkout-service    [trace=276cb59b]  GET /api/v1/checkout/cart/c-47a6ec 200 in 10ms
+2026-08-01T18:35:02.174Z  INFO   inventory-service   [trace=5a5ecdd2]  released expired reservation sku=SKU-59721
+2026-08-01T18:35:03.019Z  INFO   checkout-service    [trace=07a9038b]  GET /api/v1/checkout/cart/c-5be0e1 200 in 42ms
+2026-08-01T18:37:24.528Z  INFO   auth-service        [trace=4a0b1b04]  token validated for principal=u-780010
+2026-08-01T18:37:25.264Z  INFO   auth-service        [trace=d0742c0f]  refreshed session for principal=u-308311
+2026-08-01T18:37:34.430Z  INFO   auth-service        [trace=3822fd67]  refreshed session for principal=u-336922
+2026-08-01T18:37:55.314Z  INFO   inventory-service   [trace=af91ebb0]  GET /api/v1/inventory/sku/SKU-20467 200 in 173ms
+2026-08-01T18:37:57.276Z  INFO   checkout-service    [trace=03cd4ef9]  checkout session opened for cart=c-1c6eb8
+2026-08-01T18:38:43.906Z  INFO   inventory-service   [trace=0c19ebb9]  GET /api/v1/inventory/sku/SKU-54071 200 in 175ms
+2026-08-01T18:38:53.514Z  INFO   inventory-service   [trace=84f61aa3]  released expired reservation sku=SKU-50720
+2026-08-01T18:39:06.697Z  INFO   payment-service     [trace=164e980a]  POST /api/v1/payments/authorize 200 in 91ms
+2026-08-01T18:39:22.303Z  INFO   auth-service        [trace=f3fa5789]  refreshed session for principal=u-152669
+2026-08-01T18:39:48.604Z  INFO   auth-service        [trace=04e11f25]  POST /api/v1/auth/token 200 in 186ms
+2026-08-01T18:41:49.400Z  INFO   auth-service        [trace=4e30cd43]  token validated for principal=u-999603
+2026-08-01T18:42:04.875Z  INFO   auth-service        [trace=2460f9dd]  POST /api/v1/auth/token 200 in 102ms
+2026-08-01T18:42:09.805Z  INFO   auth-service        [trace=182fc383]  POST /api/v1/auth/token 200 in 232ms
+2026-08-01T18:42:51.203Z  INFO   auth-service        [trace=0364abbc]  POST /api/v1/auth/token 200 in 54ms
+2026-08-01T18:43:18.361Z  INFO   checkout-service    [trace=2a7b076c]  GET /api/v1/checkout/cart/c-77cc68 200 in 61ms
+2026-08-01T18:43:23.367Z  INFO   auth-service        [trace=410442fc]  POST /api/v1/auth/token 200 in 152ms
+2026-08-01T18:43:48.748Z  INFO   payment-service     [trace=cd07053d]  POST /api/v1/payments/authorize 200 in 216ms
+2026-08-01T18:43:54.258Z  INFO   checkout-service    [trace=32df3f63]  POST /api/v1/checkout/submit 200 in 159ms
+2026-08-01T18:43:55.256Z  INFO   checkout-service    [trace=d573425c]  applied promotion code=SAVE10 cart=c-9bc13f
+2026-08-01T18:44:00.821Z  INFO   checkout-service    [trace=8ad2b58c]  POST /api/v1/checkout/submit 200 in 230ms
+2026-08-01T18:44:11.445Z  INFO   inventory-service   [trace=5c230cf4]  reserved 4 units sku=SKU-73150
+2026-08-01T18:44:19.339Z  INFO   auth-service        [trace=4f8f6ee4]  refreshed session for principal=u-366711
+2026-08-01T18:45:47.779Z  INFO   auth-service        [trace=4667ae8e]  POST /api/v1/auth/token 200 in 11ms
+2026-08-01T18:45:54.904Z  INFO   inventory-service   [trace=695ef6e6]  released expired reservation sku=SKU-30659
+2026-08-01T18:46:09.046Z  INFO   payment-service     [trace=fb6bdcbc]  tokenized instrument for principal=u-627632
+2026-08-01T18:46:32.467Z  INFO   payment-service     [trace=52a66eef]  tokenized instrument for principal=u-589230
+2026-08-01T18:47:06.743Z  INFO   auth-service        [trace=30c6f883]  refreshed session for principal=u-118712
+2026-08-01T18:47:59.420Z  INFO   checkout-service    [trace=c72dcded]  GET /api/v1/checkout/cart/c-0a7811 200 in 82ms
+2026-08-01T18:48:19.042Z  INFO   payment-service     [trace=557862f6]  POST /api/v1/payments/authorize 200 in 87ms
+2026-08-01T18:49:05.040Z  INFO   payment-service     [trace=483c98e6]  tokenized instrument for principal=u-340201
+2026-08-01T18:49:09.251Z  INFO   checkout-service    [trace=6a942463]  POST /api/v1/checkout/submit 200 in 21ms
+2026-08-01T18:49:42.163Z  INFO   checkout-service    [trace=2eb884b0]  applied promotion code=SAVE10 cart=c-b250e0
+2026-08-01T18:49:48.619Z  INFO   auth-service        [trace=a8c1c908]  refreshed session for principal=u-723855
+2026-08-01T18:49:56.445Z  INFO   checkout-service    [trace=03acbca2]  applied promotion code=SAVE10 cart=c-660eb9
+2026-08-01T18:50:03.495Z  INFO   auth-service        [trace=2bf27743]  POST /api/v1/auth/token 200 in 130ms
+2026-08-01T18:50:10.352Z  INFO   auth-service        [trace=7aa778b5]  token validated for principal=u-640009
+2026-08-01T18:50:18.938Z  INFO   inventory-service   [trace=07136d09]  released expired reservation sku=SKU-39467
+2026-08-01T18:50:59.844Z  INFO   payment-service     [trace=94b10bc7]  tokenized instrument for principal=u-178626
+2026-08-01T18:51:18.392Z  INFO   auth-service        [trace=df71ca44]  refreshed session for principal=u-637665
+2026-08-01T18:51:33.833Z  INFO   payment-service     [trace=4e05cac0]  tokenized instrument for principal=u-262245
+2026-08-01T18:51:34.114Z  WARN   inventory-service   [trace=70dcc9f3]  sku cache miss rate elevated: 30%
+2026-08-01T18:51:37.529Z  INFO   inventory-service   [trace=61edc1de]  GET /api/v1/inventory/sku/SKU-34489 200 in 148ms
+2026-08-01T18:51:38.388Z  INFO   auth-service        [trace=c228fe22]  POST /api/v1/auth/token 200 in 151ms
+2026-08-01T18:52:22.009Z  INFO   checkout-service    [trace=1ce46d4c]  GET /api/v1/checkout/cart/c-f4c239 200 in 259ms
+2026-08-01T18:52:25.954Z  WARN   payment-service     [trace=397b9173]  authorize exceeded latency target: 1942ms
+2026-08-01T18:52:30.718Z  WARN   payment-service     [trace=4b6ec96b]  authorize exceeded latency target: 3951ms
+2026-08-01T18:52:32.311Z  INFO   payment-service     [trace=be2a1939]  payment captured amount=332.87 currency=USD
+2026-08-01T18:53:02.290Z  INFO   auth-service        [trace=4ac4746a]  POST /api/v1/auth/token 200 in 195ms
+2026-08-01T18:53:31.344Z  INFO   checkout-service    [trace=eea7f7f8]  applied promotion code=SAVE10 cart=c-238109
+2026-08-01T18:53:46.631Z  INFO   auth-service        [trace=52f39461]  refreshed session for principal=u-985175
+2026-08-01T18:54:14.642Z  INFO   checkout-service    [trace=9bf574f7]  POST /api/v1/checkout/submit 200 in 123ms
+2026-08-01T18:54:14.731Z  WARN   payment-service     [trace=dd54baea]  authorize request queued, awaiting worker: 1279ms
+2026-08-01T18:54:17.654Z  ERROR  checkout-service    [trace=dd54baea]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:54:19.747Z  INFO   inventory-service   [trace=9af14fe8]  GET /api/v1/inventory/sku/SKU-16370 200 in 124ms
+2026-08-01T18:54:23.366Z  INFO   payment-service     [trace=7d07a02f]  tokenized instrument for principal=u-750387
+2026-08-01T18:54:56.887Z  INFO   inventory-service   [trace=b8511a87]  GET /api/v1/inventory/sku/SKU-51558 200 in 42ms
+2026-08-01T18:54:57.227Z  WARN   payment-service     [trace=a6ae72aa]  authorize request queued, awaiting worker: 2253ms
+2026-08-01T18:54:59.878Z  ERROR  checkout-service    [trace=a6ae72aa]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:55:07.002Z  WARN   inventory-service   [trace=798baf3c]  sku cache miss rate elevated: 19%
+2026-08-01T18:55:20.111Z  WARN   payment-service     [trace=1f999661]  authorize request queued, awaiting worker: 2233ms
+2026-08-01T18:55:22.827Z  ERROR  checkout-service    [trace=1f999661]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:55:33.764Z  WARN   payment-service     [trace=d303b924]  authorize request queued, awaiting worker: 1574ms
+2026-08-01T18:55:36.569Z  ERROR  checkout-service    [trace=d303b924]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:55:37.015Z  INFO   inventory-service   [trace=c1955a82]  GET /api/v1/inventory/sku/SKU-33030 200 in 185ms
+2026-08-01T18:55:38.510Z  INFO   payment-service     [trace=5cd4e6c1]  tokenized instrument for principal=u-528616
+2026-08-01T18:55:46.536Z  WARN   checkout-service    [trace=be67cd6c]  retrying payment authorization attempt=2/3
+2026-08-01T18:56:04.237Z  INFO   auth-service        [trace=134d2115]  refreshed session for principal=u-186557
+2026-08-01T18:56:19.226Z  WARN   payment-service     [trace=88f86ddb]  authorize request queued, awaiting worker: 1610ms
+2026-08-01T18:56:21.958Z  ERROR  checkout-service    [trace=88f86ddb]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:56:37.042Z  WARN   payment-service     [trace=c4fe97df]  authorize request queued, awaiting worker: 2157ms
+2026-08-01T18:56:39.724Z  ERROR  checkout-service    [trace=c4fe97df]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:56:44.840Z  WARN   payment-service     [trace=ec6573c7]  authorize request queued, awaiting worker: 2144ms
+2026-08-01T18:56:47.626Z  ERROR  checkout-service    [trace=ec6573c7]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:56:53.090Z  INFO   auth-service        [trace=57a9a7e4]  refreshed session for principal=u-269994
+2026-08-01T18:57:13.146Z  INFO   payment-service     [trace=551c4029]  POST /api/v1/payments/authorize 200 in 23ms
+2026-08-01T18:57:20.290Z  WARN   payment-service     [trace=fc1f1ce0]  authorize request queued, awaiting worker: 1461ms
+2026-08-01T18:57:22.891Z  ERROR  checkout-service    [trace=fc1f1ce0]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:57:25.077Z  WARN   payment-service     [trace=8398b2c8]  authorize exceeded latency target: 2131ms
+2026-08-01T18:57:29.309Z  WARN   payment-service     [trace=2af99637]  authorize request queued, awaiting worker: 1376ms
+2026-08-01T18:57:32.041Z  ERROR  checkout-service    [trace=2af99637]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:57:50.222Z  INFO   inventory-service   [trace=f716fc71]  GET /api/v1/inventory/sku/SKU-98061 200 in 64ms
+2026-08-01T18:57:53.968Z  WARN   payment-service     [trace=76f26fc3]  authorize exceeded latency target: 1815ms
+2026-08-01T18:57:59.535Z  ERROR  payment-service     [trace=f5f7bee4]  authorize failed: deadline exceeded after 5000ms
+2026-08-01T18:58:08.063Z  INFO   payment-service     [trace=d6178646]  POST /api/v1/payments/authorize 200 in 245ms
+2026-08-01T18:58:14.064Z  INFO   checkout-service    [trace=14e4909b]  checkout session opened for cart=c-1014fe
+2026-08-01T18:58:16.998Z  ERROR  checkout-service    [trace=0f4c0f1d]  504 returned to client: payment-service unresponsive
+2026-08-01T18:58:17.177Z  INFO   payment-service     [trace=496c375a]  tokenized instrument for principal=u-954872
+2026-08-01T18:58:35.686Z  WARN   payment-service     [trace=798caee9]  authorize exceeded latency target: 2657ms
+2026-08-01T18:58:39.430Z  INFO   auth-service        [trace=108593f7]  token validated for principal=u-603812
+2026-08-01T18:58:41.578Z  ERROR  payment-service     [trace=e3c50c98]  authorize failed: deadline exceeded after 5000ms
+2026-08-01T18:58:41.805Z  WARN   payment-service     [trace=9813a54d]  authorize exceeded latency target: 2620ms
+2026-08-01T18:58:43.556Z  WARN   payment-service     [trace=bc5e7975]  authorize request queued, awaiting worker: 1560ms
+2026-08-01T18:58:44.461Z  INFO   inventory-service   [trace=e681e38b]  GET /api/v1/inventory/sku/SKU-57405 200 in 181ms
+2026-08-01T18:58:46.419Z  ERROR  checkout-service    [trace=bc5e7975]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T18:58:49.960Z  WARN   payment-service     [trace=40f5e897]  authorize exceeded latency target: 4177ms
+2026-08-01T18:59:19.498Z  INFO   inventory-service   [trace=3ec269d6]  reserved 2 units sku=SKU-62356
+2026-08-01T18:59:20.154Z  ERROR  payment-service     [trace=8f3fd3f3]  authorize failed: deadline exceeded after 5000ms
+2026-08-01T18:59:26.888Z  INFO   checkout-service    [trace=e4f54c03]  checkout session opened for cart=c-4f6c4e
+2026-08-01T18:59:35.406Z  INFO   auth-service        [trace=057b1eca]  token validated for principal=u-210027
+2026-08-01T18:59:46.661Z  WARN   inventory-service   [trace=509a5fec]  sku cache miss rate elevated: 30%
+2026-08-01T19:00:03.248Z  WARN   payment-service     [trace=f7214bb9]  authorize request queued, awaiting worker: 1992ms
+2026-08-01T19:00:06.206Z  ERROR  checkout-service    [trace=f7214bb9]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T19:00:06.355Z  ERROR  checkout-service    [trace=e5af5142]  504 returned to client: payment-service unresponsive
+2026-08-01T19:00:11.297Z  ERROR  payment-service     [trace=34cb5cde]  authorize failed: deadline exceeded after 5000ms
+2026-08-01T19:00:26.708Z  WARN   payment-service     [trace=fa8f748e]  authorize exceeded latency target: 3127ms
+2026-08-01T19:00:38.573Z  WARN   payment-service     [trace=87011aeb]  authorize exceeded latency target: 4020ms
+2026-08-01T19:01:19.950Z  INFO   payment-service     [trace=e4b15707]  POST /api/v1/payments/authorize 200 in 75ms
+2026-08-01T19:01:22.003Z  WARN   payment-service     [trace=7fac7305]  authorize exceeded latency target: 4256ms
+2026-08-01T19:01:24.111Z  INFO   inventory-service   [trace=10db53ce]  GET /api/v1/inventory/sku/SKU-47204 200 in 233ms
+2026-08-01T19:01:27.384Z  INFO   inventory-service   [trace=39086483]  released expired reservation sku=SKU-75200
+2026-08-01T19:01:31.255Z  INFO   checkout-service    [trace=ad323b5e]  checkout session opened for cart=c-813607
+2026-08-01T19:01:41.279Z  INFO   checkout-service    [trace=461f5e1b]  checkout session opened for cart=c-ad60e2
+2026-08-01T19:01:51.766Z  ERROR  payment-service     [trace=4b57d808]  authorize failed: deadline exceeded after 5000ms
+2026-08-01T19:02:01.945Z  INFO   payment-service     [trace=f9085386]  payment captured amount=67.64 currency=USD
+2026-08-01T19:03:00.108Z  INFO   inventory-service   [trace=2cf3b10f]  reserved 2 units sku=SKU-96431
+2026-08-01T19:03:19.661Z  WARN   checkout-service    [trace=a2bf4d3b]  retrying payment authorization attempt=2/3
+2026-08-01T19:03:28.607Z  ERROR  checkout-service    [trace=f8b2227b]  504 returned to client: payment-service unresponsive
+2026-08-01T19:03:42.644Z  INFO   inventory-service   [trace=bef47175]  GET /api/v1/inventory/sku/SKU-98921 200 in 112ms
+2026-08-01T19:03:53.699Z  WARN   inventory-service   [trace=61bd77eb]  sku cache miss rate elevated: 31%
+2026-08-01T19:04:05.000Z  INFO   auth-service        [trace=462b7bb3]  token validated for principal=u-910746
+2026-08-01T19:04:11.880Z  INFO   checkout-service    [trace=147f5287]  GET /api/v1/checkout/cart/c-98c71d 200 in 115ms
+2026-08-01T19:04:12.180Z  INFO   payment-service     [trace=a3a74d03]  tokenized instrument for principal=u-825021
+2026-08-01T19:04:22.499Z  WARN   payment-service     [trace=6d59db85]  authorize request queued, awaiting worker: 1317ms
+2026-08-01T19:04:25.122Z  ERROR  checkout-service    [trace=6d59db85]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T19:05:02.957Z  WARN   payment-service     [trace=d02806c2]  authorize request queued, awaiting worker: 1100ms
+2026-08-01T19:05:05.911Z  ERROR  checkout-service    [trace=d02806c2]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T19:05:24.428Z  ERROR  checkout-service    [trace=6eca75ff]  504 returned to client: payment-service unresponsive
+2026-08-01T19:05:47.766Z  WARN   payment-service     [trace=e988a666]  authorize request queued, awaiting worker: 989ms
+2026-08-01T19:05:48.491Z  ERROR  auth-service        [trace=707db773]  token refresh failed for principal=svc-batch-loader: expired credential
+2026-08-01T19:05:50.708Z  ERROR  checkout-service    [trace=e988a666]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T19:05:52.341Z  INFO   auth-service        [trace=8d0c2a8f]  token validated for principal=u-708239
+2026-08-01T19:05:53.602Z  ERROR  payment-service     [trace=212ce5c6]  authorize failed: deadline exceeded after 5000ms
+2026-08-01T19:06:01.485Z  INFO   checkout-service    [trace=e084cc96]  GET /api/v1/checkout/cart/c-011d39 200 in 233ms
+2026-08-01T19:06:09.878Z  WARN   payment-service     [trace=93cdf9ec]  authorize request queued, awaiting worker: 1789ms
+2026-08-01T19:06:12.561Z  ERROR  checkout-service    [trace=93cdf9ec]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T19:06:23.153Z  INFO   inventory-service   [trace=13e3c47e]  reserved 4 units sku=SKU-14511
+2026-08-01T19:06:40.727Z  INFO   inventory-service   [trace=1782c914]  reserved 3 units sku=SKU-56561
+2026-08-01T19:06:42.147Z  INFO   checkout-service    [trace=6345880c]  checkout session opened for cart=c-316ee2
+2026-08-01T19:06:55.277Z  WARN   payment-service     [trace=ca0f5fe8]  authorize exceeded latency target: 2750ms
+2026-08-01T19:07:04.369Z  WARN   payment-service     [trace=816646f4]  authorize exceeded latency target: 2922ms
+2026-08-01T19:07:13.245Z  WARN   checkout-service    [trace=c156ca38]  retrying payment authorization attempt=2/3
+2026-08-01T19:07:18.227Z  ERROR  checkout-service    [trace=cb971b1a]  504 returned to client: payment-service unresponsive
+2026-08-01T19:07:25.927Z  ERROR  auth-service        [trace=28b686be]  token refresh failed for principal=svc-batch-loader: expired credential
+2026-08-01T19:07:29.327Z  INFO   auth-service        [trace=4352e925]  refreshed session for principal=u-532946
+2026-08-01T19:07:58.544Z  INFO   checkout-service    [trace=f9e672ee]  GET /api/v1/checkout/cart/c-695568 200 in 134ms
+2026-08-01T19:08:11.924Z  INFO   payment-service     [trace=d1ef9114]  tokenized instrument for principal=u-861836
+2026-08-01T19:08:28.178Z  INFO   inventory-service   [trace=b14dab33]  released expired reservation sku=SKU-40422
+2026-08-01T19:08:32.710Z  INFO   auth-service        [trace=35f382dd]  token validated for principal=u-742240
+2026-08-01T19:09:08.171Z  INFO   inventory-service   [trace=704d328b]  released expired reservation sku=SKU-60269
+2026-08-01T19:09:10.664Z  ERROR  checkout-service    [trace=1925628b]  504 returned to client: payment-service unresponsive
+2026-08-01T19:09:12.287Z  WARN   payment-service     [trace=bf38559c]  authorize exceeded latency target: 3002ms
+2026-08-01T19:09:21.815Z  INFO   payment-service     [trace=4a091672]  payment captured amount=374.09 currency=USD
+2026-08-01T19:09:25.943Z  INFO   inventory-service   [trace=9ea70c50]  released expired reservation sku=SKU-41746
+2026-08-01T19:09:33.301Z  ERROR  checkout-service    [trace=f74318e6]  504 returned to client: payment-service unresponsive
+2026-08-01T19:09:42.308Z  WARN   payment-service     [trace=8a368871]  authorize request queued, awaiting worker: 1781ms
+2026-08-01T19:09:44.982Z  ERROR  checkout-service    [trace=8a368871]  POST /api/v1/checkout/submit failed: upstream timeout calling payment-service after 3000ms
+2026-08-01T19:09:50.129Z  WARN   payment-service     [trace=6cf10958]  authorize exceeded latency target: 2918ms
+2026-08-01T19:09:57.878Z  INFO   checkout-service    [trace=c154d284]  applied promotion code=SAVE10 cart=c-95c9bd
+2026-08-01T19:10:02.335Z  WARN   checkout-service    [trace=18ade14f]  retrying payment authorization attempt=3/3
+2026-08-01T19:10:09.498Z  INFO   auth-service        [trace=309d46ea]  token validated for principal=u-645755
+2026-08-01T19:10:13.538Z  INFO   payment-service     [trace=415d7779]  POST /api/v1/payments/authorize 200 in 130ms
+2026-08-01T19:10:15.010Z  WARN   checkout-service    [trace=17afa7d4]  retrying payment authorization attempt=3/3

@@ -1,0 +1,9 @@
+# Pinned to the versions this tutorial was run against. This ecosystem moves
+# fast; if you upgrade and something breaks, start from these.
+langchain==1.5.2
+langchain-core==1.9.0
+langchain-openai==1.8.6
+langgraph==1.2.25
+langgraph-checkpoint==4.3.2
+langsmith==0.16.8
+python-dotenv==1.2.4
