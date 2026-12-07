@@ -20,7 +20,7 @@ any LangChain or AI experience.
 |---|---|---|
 | 1 | [`day-1/`](day-1/) | What an agent is, and how to build one |
 | 2 | [`day-2/`](day-2/) | What happens when one of its tools breaks |
-| 3 | `day-3/` | Making it ask you before doing something risky |
+| 3 | [`day-3/`](day-3/) | Making it ask you before doing something risky |
 | 4 | `day-4/` | Setting limits so it can't run away |
 
 New days are added as they're published. If a folder isn't here yet, it's coming.
