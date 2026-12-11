@@ -71,19 +71,6 @@ Don't copy my 12. Look at how many model calls your good runs take (the totals
 the script prints, or your traces), and set the cap a little above that. Change
 models, and check again.
 
-## One oddity to look for
-
-With limits on, all 5 of my Qwen3.6 runs asked me to approve a second restart.
-I approved it, and then the restart limit refused it. I was asked to approve
-something that was never going to run.
-
-I wondered whether the order of the middleware list was to blame, so I moved
-`HumanInTheLoopMiddleware` to the front and ran it 5 more times. 4 of 5 still
-asked. The order isn't the cause. When the restart limit refuses a call, it
-adds a note saying so, but the agent's request to restart is still there, and
-the gate asks you about every restart request it sees. If those extra questions
-matter in your app, check the count yourself before showing the approval prompt.
-
 ## Small print: why the step limit went up to 100
 
 Each piece of middleware adds steps behind the scenes, so the old limit of 30
