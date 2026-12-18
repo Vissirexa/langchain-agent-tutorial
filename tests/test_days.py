@@ -96,9 +96,8 @@ class Day4(unittest.TestCase):
         self.assertEqual(code, 0, out)
         self.assertIn("Restarts executed: ['payment-service']", out)  # the second and later are refused
         self.assertIn("Model call limits exceeded", out)
-        # The model itself is called exactly 12 times. (agent.py's "Model calls:" line
-        # counts AI messages, which includes the limit's stop message, so it prints 13.)
-        self.assertEqual(len(model.seen), 12)
+        self.assertEqual(len(model.seen), 12)  # the model itself is called exactly 12 times
+        self.assertIn("Model calls: 12 ", out)  # and the summary line says so (not 13)
 
     def test_without_limits_every_approved_restart_runs(self):
         script = [call("restart_service", service=PAYMENT) for _ in range(3)] + [answer("Done.")]
@@ -106,6 +105,7 @@ class Day4(unittest.TestCase):
         self.assertEqual(code, 0, out)
         self.assertEqual(out.count("APPROVAL NEEDED"), 3)
         self.assertIn("Restarts executed: ['payment-service', 'payment-service', 'payment-service']", out)
+        self.assertIn("Model calls: 4 ", out)
 
 
 if __name__ == "__main__":

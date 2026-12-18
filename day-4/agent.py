@@ -125,7 +125,10 @@ if __name__ == "__main__":
         print("\n" + result["messages"][-1].content)
 
     # Read the run back from the checkpoint: this is the whole thread, every resume.
-    msgs = agent.get_state(config).values.get("messages", [])
-    model_calls = sum(1 for m in msgs if m.type == "ai")
+    state = agent.get_state(config).values
+    msgs = state.get("messages", [])
+    # With limits on, use the limit's own count. Counting AI messages would also
+    # count the "limits exceeded" message the limit adds when it stops the run.
+    model_calls = state.get("thread_model_call_count", sum(1 for m in msgs if m.type == "ai"))
     tool_calls = sum(1 for m in msgs if m.type == "tool")
     print(f"\nModel calls: {model_calls}  Tool results: {tool_calls}  Restarts executed: {RESTARTS or 'none'}")
