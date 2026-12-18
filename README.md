@@ -117,6 +117,13 @@ on a Mac.
 
 Pinned in `requirements.txt`: langchain 1.5.2, langgraph 1.2.25, langsmith 0.16.8.
 
+## Tests
+
+`python -m unittest discover -s tests` runs every day's `agent.py` end to end
+with a scripted model in place of a real one, so it needs no API key and makes
+no network calls. It checks the wiring each day teaches (retries, error
+messages, the approval gate, the limits), not how well a real model does.
+
 ## License
 
 MIT
