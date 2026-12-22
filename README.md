@@ -23,8 +23,6 @@ any LangChain or AI experience.
 | 3 | [`day-3/`](day-3/) | Making it ask you before doing something risky |
 | 4 | [`day-4/`](day-4/) | Setting limits so it can't run away |
 
-New days are added as they're published. If a folder isn't here yet, it's coming.
-
 ## Quickstart (about 15 minutes)
 
 You need **Python 3.11 or newer**. Check with `python --version`

@@ -108,4 +108,4 @@ if __name__ == "__main__":
         print("STOPPED: the agent used all 30 steps without giving an answer (the step cap).\n"
               "Look at the tool calls above. Did it keep asking for the same thing?")
         raise SystemExit(1)
-    print(messages[-1].content)
+    print(messages[-1].text)

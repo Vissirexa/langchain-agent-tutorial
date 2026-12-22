@@ -105,5 +105,5 @@ if __name__ == "__main__":
         result = None
 
     if result:
-        print("\n" + result["messages"][-1].content)
+        print("\n" + result["messages"][-1].text)
     print(f"\nRestarts executed: {RESTARTS or 'none'}")

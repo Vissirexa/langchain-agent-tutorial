@@ -54,6 +54,12 @@ def answer(text: str) -> AIMessage:
     return AIMessage(content=text)
 
 
+def answer_in_blocks(*texts: str) -> AIMessage:
+    """The same, but as a list of content blocks, the shape some providers return
+    (OpenAI's Responses API, for one)."""
+    return AIMessage(content=[{"type": "text", "text": t, "annotations": []} for t in texts])
+
+
 def forever(name: str, **args):
     """A model that never stops calling the same tool."""
     while True:

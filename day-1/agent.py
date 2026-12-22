@@ -51,4 +51,4 @@ if __name__ == "__main__":
     for msg in result["messages"]:
         for call in getattr(msg, "tool_calls", None) or []:
             print(f"  tool call: {call['name']}({call['args']})")
-    print("\n" + result["messages"][-1].content)
+    print("\n" + result["messages"][-1].text)

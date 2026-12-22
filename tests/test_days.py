@@ -12,7 +12,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from scripted import answer, call, forever, run_day  # noqa: E402
+from scripted import answer, answer_in_blocks, call, forever, run_day  # noqa: E402
 
 CHECKOUT = "checkout-service"
 PAYMENT = "payment-service"
@@ -106,6 +106,19 @@ class Day4(unittest.TestCase):
         self.assertEqual(out.count("APPROVAL NEEDED"), 3)
         self.assertIn("Restarts executed: ['payment-service', 'payment-service', 'payment-service']", out)
         self.assertIn("Model calls: 4 ", out)
+
+
+class ListStyleAnswer(unittest.TestCase):
+    def test_every_day_prints_the_text_of_a_block_answer(self):
+        for day in (1, 2, 3, 4):
+            with self.subTest(day=day):
+                code, out, _ = run_day(day, [
+                    call("get_service_health", service=PAYMENT),
+                    answer_in_blocks("Root cause: ", "payment-service."),
+                ])
+                self.assertEqual(code, 0, out)
+                self.assertIn("\nRoot cause: payment-service.\n", out)
+                self.assertNotIn("annotations", out)  # the text, not the raw list
 
 
 if __name__ == "__main__":

@@ -122,7 +122,7 @@ if __name__ == "__main__":
         result = None
 
     if result:
-        print("\n" + result["messages"][-1].content)
+        print("\n" + result["messages"][-1].text)
 
     # Read the run back from the checkpoint: this is the whole thread, every resume.
     state = agent.get_state(config).values
